@@ -81,6 +81,7 @@ Originally published as an ebook [How to become a better CTO](https://brainhub.e
 - [Managing and Motivating Developers: Tips for Management Cluefulness | CIO](http://www.cio.com/article/2435469/developer/managing-and-motivating-developers--tips-for-management-cluefulness.html) : **Blog post** : Encouraging productivity from your programming staff - at least in the developers' estimation - requires a few special techniques.
 - [21 Rules of Thumb for Managing Software People and Teams](http://www.informit.com/articles/article.aspx?p=1984066) : **Blog post** : An oft-overlooked tool in a manager's arsenal is the 'rule of thumb'—a short, pithy statement embodying a powerful message that makes a lasting impression on the listener.
 - [7 simple rules for hiring great developers | JavaWorld](http://www.javaworld.com/article/2089880/mobile-java/7-simple-rules-for-hiring-great-developers.html) : **Blog post** : Top developers can write their own ticket in today's tech hiring market, so how do smaller operations or startups attract skilled talent? From weeding out rocks stars to mentoring on the job, hiring managers explain how they build dev teams that really work.
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 
 ## Culture
